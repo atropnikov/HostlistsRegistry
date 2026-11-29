@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-11-29T03:33:27.942Z
+! Last modified: 2026-11-29T21:36:17.415Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -861,6 +861,7 @@
 ||analytics.algoepico.net^
 ||analytics.bitrix.info^
 ||analytics.cloudron.io^
+||analytics.csasecurityapp.com^
 ||analytics.ext.go-tellm.com^
 ||analytics.google.com^
 ||analytics.htmedia.in^

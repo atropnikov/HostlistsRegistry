@@ -2,7 +2,7 @@
 ! Title: SWE: Frellwit's Swedish Hosts File
 ! Description: Aims to get rid of ads, tracking, scams & badware on (mostly) Swedish websites.
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists/
-! Last modified: 2026-11-26T13:46:14.502Z
+! Last modified: 2026-11-30T15:00:07.732Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -747,6 +747,7 @@
 127.0.0.1 royapp.com
 127.0.0.1 rpofsweden.com
 127.0.0.1 rpofsweden.se
+127.0.0.1 rqs.eurocampings.se
 127.0.0.1 rtax.criteo.com
 127.0.0.1 rumcdn.geoedge.be
 127.0.0.1 rum-collector-2.pingdom.net
@@ -754,6 +755,7 @@
 127.0.0.1 rum-reporter-prod.exp.bn.nr
 127.0.0.1 rum-static.pingdom.net
 127.0.0.1 runtnc.net
+127.0.0.1 rytics.eurocampings.se
 127.0.0.1 s.cartbooster.io
 127.0.0.1 s.moatads.com
 127.0.0.1 s.ntv.io

@@ -2,7 +2,7 @@
 ! Title: Dan Pollock's List
 ! Description: Blocks certain pop-up traps, prevents user tracking, blocks most advertising.
 ! Homepage: https://someonewhocares.org/
-! Last modified: 2026-11-29T03:33:28.089Z
+! Last modified: 2026-12-01T05:41:57.415Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -2561,6 +2561,7 @@
 0.0.0.0 openinternetexchange.net
 0.0.0.0 openoverflow.com
 0.0.0.0 optionmodifycanitem.info
+0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 orange.npix.net
 0.0.0.0 orangemali.fr
 0.0.0.0 orangf.fr

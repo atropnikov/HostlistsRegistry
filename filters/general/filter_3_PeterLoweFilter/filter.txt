@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-02T01:37:09.626Z
+! Last modified: 2026-12-03T00:01:09.939Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -1788,6 +1788,7 @@
 ||gothamads.com^
 ||gotraffic.net^
 ||gp.dejanews.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||granlite.com^
 ||grapeshot.co.uk^
@@ -2456,6 +2457,7 @@
 ||orionember.com^
 ||ota.cartrawler.com^
 ||otheve.beacon.qq.com^
+||otidapi.com^
 ||otto-images.developershed.com^
 ||ourdreamstaticpages.pages.dev^
 ||outbrain.com^
@@ -2479,6 +2481,7 @@
 ||pageranktop.com^
 ||painstakingpickle.com^
 ||paleleaf.com^
+||pangle.io^
 ||panickypancake.com^
 ||panoramicplane.com^
 ||parachutehome.sjv.io^
@@ -3366,6 +3369,7 @@
 ||understoodocean.com^
 ||undertone.com^
 ||unidentifiedanalytics.web.app^
+||unifybots.com^
 ||unloadyourself.com^
 ||unruly.co^
 ||unrulymedia.com^

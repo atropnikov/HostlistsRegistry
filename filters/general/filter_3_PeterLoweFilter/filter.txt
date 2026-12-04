@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-04T01:49:37.566Z
+! Last modified: 2026-12-04T13:39:44.989Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -329,7 +329,6 @@
 ||adreporting.com^
 ||adrevolver.com^
 ||adriver.ru^
-||adrolays.de^
 ||adrotate.de^
 ||adrotic.girlonthenet.com^
 ||adrta.com^
@@ -1189,7 +1188,6 @@
 ||causecherry.com^
 ||cautiouscredit.com^
 ||cbanners.virtuagirlhd.com^
-||cbzxy.com^
 ||cdn.bannerflow.com^
 ||cdn.branch.io^
 ||cdn.freshmarketer.com^
@@ -1281,6 +1279,7 @@
 ||clickbrokers.com^
 ||clickcease.com^
 ||clickdensity.com^
+||clickedyclick.com^
 ||clickfuse.com^
 ||clickhereforcellphones.com^
 ||clickngo.top^
@@ -1402,7 +1401,6 @@
 ||cpx.to^
 ||cpxinteractive.com^
 ||cqcounter.com^
-||crabbychin.com^
 ||craktraffic.com^
 ||crashchance.com^
 ||crashlytics.com^
@@ -3128,7 +3126,6 @@
 ||tagtoo.com^
 ||tailsweep.com^
 ||tailsweep.se^
-||takethatad.com^
 ||tamgrt.com^
 ||tangibleteam.com^
 ||tangyamount.com^
@@ -3200,7 +3197,6 @@
 ||tinytendency.com^
 ||tiresomethunder.com^
 ||tkbo.com^
-||tls.telemetry.swe.quicinc.com^
 ||tlvmedia.com^
 ||tm.br.de^
 ||tnkexchange.com^
@@ -3509,7 +3505,6 @@
 ||www.photo-ads.co.uk^
 ||www8.glam.com^
 ||wwwpromoter.com^
-||x-traceur.com^
 ||x6.yakiuchi.com^
 ||xad.com^
 ||xapads.com^

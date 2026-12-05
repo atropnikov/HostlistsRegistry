@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-05T03:26:21.192Z
+! Last modified: 2026-12-05T13:02:34.309Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -685,6 +685,8 @@
 ||adserver.virginmedia.com^
 ||adserver.waggonerguide.com^
 ||adserver01.de^
+||adserver1-images.backbeatmedia.com^
+||adserver1.backbeatmedia.com^
 ||adserverplus.com^
 ||adserverpub.com^
 ||adserversolutions.com^
@@ -975,7 +977,6 @@
 ||b.videoamp.com^
 ||b3.videoamp.com^
 ||ba.afl.rakuten.co.jp^
-||backbeatmedia.com^
 ||backtension.com^
 ||bagave.com^
 ||bagsurprise.com^
@@ -1141,6 +1142,7 @@
 ||bubblyaction.com^
 ||buddycanvas.com^
 ||bugpuk.ru^
+||bullseye.backbeatmedia.com^
 ||buysellads.com^
 ||buzzonclick.com^
 ||bwp.download.com^

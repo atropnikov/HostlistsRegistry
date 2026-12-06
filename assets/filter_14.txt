@@ -2,7 +2,7 @@
 ! Title: POL: Polish filters for Pi hole
 ! Description: Polish filters for Pi hole.
 ! Homepage: https://www.certyficate.it/
-! Last modified: 2026-12-05T13:02:36.829Z
+! Last modified: 2026-12-06T21:12:22.897Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -1457,3 +1457,7 @@
 0.0.0.0 www.apteline.ecipo.life
 0.0.0.0 ecipo.life
 0.0.0.0 www.ecipo.life
+0.0.0.0 apteline.hervisale.shop
+0.0.0.0 www.apteline.hervisale.shop
+0.0.0.0 hervisale.shop
+0.0.0.0 www.hervisale.shop

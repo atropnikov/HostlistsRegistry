@@ -2,7 +2,7 @@
 ! Title: Dan Pollock's List
 ! Description: Blocks certain pop-up traps, prevents user tracking, blocks most advertising.
 ! Homepage: https://someonewhocares.org/
-! Last modified: 2026-12-11T14:10:05.094Z
+! Last modified: 2026-12-14T22:03:07.795Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -2871,6 +2871,7 @@
 0.0.0.0 sociagil.fr
 0.0.0.0 societegernerale.fr
 0.0.0.0 societergenerale.fr
+0.0.0.0 socrepes.shop
 0.0.0.0 sofaglobal.best
 0.0.0.0 sofia.whatcaniseeinkiev.info
 0.0.0.0 software-updates.co

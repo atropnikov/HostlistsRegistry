@@ -2,7 +2,7 @@
 ! Title: AdAway Default Blocklist
 ! Description: AdAway is an open source ad blocker for Android using the hosts file.
 ! Homepage: https://github.com/AdAway/adaway.github.io/
-! Last modified: 2023-05-01T07:14:32.174Z
+! Last modified: 2026-12-15T16:28:48.226Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -1810,7 +1810,6 @@
 127.0.0.1 personalization.bloomberg.com
 127.0.0.1 tracking.bloomberg.com
 
-127.0.0.1 cdn.bluebillywig.com
 127.0.0.1 stats.bluebillywig.com
 127.0.0.1 vms.bluebillywig.com
 
@@ -7948,7 +7947,6 @@
 127.0.0.1 cdn.usefathom.com
 
 127.0.0.1 geocode.usefomo.com
-127.0.0.1 www.usefomo.com
 
 127.0.0.1 segment.api.useinsider.com
 

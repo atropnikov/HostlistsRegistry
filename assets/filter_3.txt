@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-18T16:41:23.538Z
+! Last modified: 2026-12-18T20:57:56.374Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -2809,6 +2809,7 @@
 ||s.adroll.com^
 ||s.appreports.net^
 ||s.dmmew.com^
+||s.ocado.com^
 ||s.onlinharshmadia.com^
 ||s.uuidksinc.net^
 ||s20dh7e9dh.com^
@@ -3253,6 +3254,7 @@
 ||trackedweb.net^
 ||tracker.bannerflow.com^
 ||tracker.cdnbye.com^
+||tracker.clawodoo.com^
 ||tracker.colatv88xb.cc^
 ||tracker.icerocket.com^
 ||tracker.metricool.com^

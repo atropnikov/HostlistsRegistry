@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-17T23:25:03.216Z
+! Last modified: 2026-12-18T10:58:47.328Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -2356,6 +2356,7 @@
 ||newads.bangbros.com^
 ||newnet.qsrch.com^
 ||newnudecash.com^
+||news-bobeho.com^
 ||news-cdn.site^
 ||newsadsppush.com^
 ||newsbotnet.com^

@@ -2,7 +2,7 @@
 ! Title: Peter Lowe's List
 ! Description: Filter that blocks ads, trackers, and other nasty things.
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-18T10:58:47.328Z
+! Last modified: 2026-12-18T16:41:23.538Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -857,7 +857,6 @@
 ||amazingcounters.com^
 ||amazon-adsystem.com^
 ||americash.com^
-||ampscamp.net^
 ||amung.us^
 ||analytics-fe.digital-cloud-prem.medallia.eu^
 ||analytics-production.hapyak.com^
@@ -892,7 +891,6 @@
 ||analytics.tiktok.com^
 ||analytics.xelondigital.com^
 ||analytics.yahoo.com^
-||analyticsapi.happypancake.net^
 ||ancientact.com^
 ||androiddownload.net^
 ||aniview.com^
@@ -1345,6 +1343,7 @@
 ||compactbanner.com^
 ||comparereaction.com^
 ||compilework.com^
+||comprabanner.it^
 ||conditionchange.com^
 ||conductrics.com^
 ||confiant-integrations.net^
@@ -1393,7 +1392,6 @@
 ||counter.snackly.co^
 ||counting.kmindex.ru^
 ||coupling-media.de^
-||cowbelltime.com^
 ||coxmt.com^
 ||cozyhillside.com^
 ||cpalead.com^
@@ -1504,7 +1502,6 @@
 ||dogcollarfavourbluff.com^
 ||domaining.in^
 ||domdex.com^
-||doqpm.click^
 ||dotmetrics.net^
 ||dotomi.com^
 ||doubleclick.com^
@@ -1890,7 +1887,6 @@
 ||iadnet.com^
 ||ibillboard.com^
 ||icptrack.com^
-||icywinter.com^
 ||id5-sync.com^
 ||idealadvertising.net^
 ||idevaffiliate.com^
@@ -1909,7 +1905,6 @@
 ||images-pw.secureserver.net^
 ||img.prohardver.hu^
 ||imgpromo.easyrencontre.com^
-||immensehoney.com^
 ||imonomy.com^
 ||imp.i312864.net^
 ||impchkdsp.com^
@@ -2404,7 +2399,6 @@
 ||offerforge.com^
 ||offermatica.com^
 ||offers.gateway-lts450.com^
-||offers.ltsc-has.com^
 ||offshoregeology.com^
 ||ogads-pa.googleapis.com^
 ||oglasi.posjetnica.com^
@@ -2864,7 +2858,6 @@
 ||segment-cdn.producthunt.com^
 ||selectivesummer.com^
 ||semasio.net^
-||sendmepixel.com^
 ||seraphichorizon.com^
 ||serendipityecho.com^
 ||serv0.com^
@@ -2955,7 +2948,6 @@
 ||sombersea.com^
 ||sombersquirrel.com^
 ||sombersurprise.com^
-||somniture.stuff.co.nz^
 ||somoaudience.com^
 ||sonobi.com^
 ||sourcepoint.vice.com^

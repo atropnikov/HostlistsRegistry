@@ -2,7 +2,7 @@
 ! Title: POL: Polish filters for Pi hole
 ! Description: Polish filters for Pi hole.
 ! Homepage: https://www.certyficate.it/
-! Last modified: 2026-12-06T21:12:22.897Z
+! Last modified: 2026-12-19T11:50:43.328Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -1461,3 +1461,19 @@
 0.0.0.0 www.apteline.hervisale.shop
 0.0.0.0 hervisale.shop
 0.0.0.0 www.hervisale.shop
+0.0.0.0 0.fb.stg.html-load.com
+0.0.0.0 1.fb.stg.html-load.com
+0.0.0.0 2.fb.stg.html-load.com
+0.0.0.0 3.fb.stg.html-load.com
+0.0.0.0 4.fb.stg.html-load.com
+0.0.0.0 5.fb.stg.html-load.com
+0.0.0.0 6.fb.stg.html-load.com
+0.0.0.0 7.fb.stg.html-load.com
+0.0.0.0 8.fb.stg.html-load.com
+0.0.0.0 9.fb.stg.html-load.com
+0.0.0.0 fb.stg.html-load.com
+0.0.0.0 es.html-load.com
+0.0.0.0 fun.suburbantipi.com
+0.0.0.0 luck.spikeearrings.com
+0.0.0.0 smog.seminarhost.com
+0.0.0.0 adshield-fallback-staging-yp6cs.b-cdn.net

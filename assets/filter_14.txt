@@ -2,7 +2,7 @@
 ! Title: POL: Polish filters for Pi hole
 ! Description: Polish filters for Pi hole.
 ! Homepage: https://www.certyficate.it/
-! Last modified: 2026-12-24T13:28:44.250Z
+! Last modified: 2026-12-25T13:17:47.012Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
@@ -1488,3 +1488,4 @@
 0.0.0.0 pixel-router.gazeta.pl
 0.0.0.0 gtm.mediaexpert.pl
 0.0.0.0 gtm.tezenis.com
+0.0.0.0 sgtm.ikea.com
